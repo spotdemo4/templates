@@ -377,11 +377,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796273219,
-        "narHash": "sha256-twmk6z756GXV7ifMADJ0Ylxp9Y3R/iI70FCotZel5fk=",
+        "lastModified": 1796297095,
+        "narHash": "sha256-sEhdVfiIyDS/Ht5/m2byt3kS7cyIEweG4WCR5m7hvP0=",
         "owner": "spotdemo4",
         "repo": "trevpkgs",
-        "rev": "95a6e4bf21d3f07fd088099165ba0b0c3793dec4",
+        "rev": "d8600365af4c63da0416ffe66a584ca79113bbb4",
         "type": "github"
       },
       "original": {
@@ -410,16 +410,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1795414427,
-        "narHash": "sha256-9smCXvLbNCpVEUWrS8HUpkIqeTte0M1IjVAkRIWl12M=",
-        "ref": "refs/tags/v1.13.0",
-        "rev": "eb6cc0816ca96f6b5eb3fca41b6f9595bdf94c94",
-        "revCount": 1151,
+        "lastModified": 1796324578,
+        "narHash": "sha256-d4/iLbFmUy3kPZtXqFZBBwZg9Xv970dyjKDnEzRbUvY=",
+        "ref": "refs/tags/v1.14.1",
+        "rev": "7b3771c6abcf64e2bbcd310ae597140bd26bb376",
+        "revCount": 1239,
         "type": "git",
         "url": "https://trev.zip/llc/TrevRPC.git"
       },
       "original": {
-        "ref": "refs/tags/v1.13.0",
+        "ref": "refs/tags/v1.14.1",
         "type": "git",
         "url": "https://trev.zip/llc/TrevRPC.git"
       }
@@ -439,17 +439,17 @@
         "trevrpc": "trevrpc"
       },
       "locked": {
-        "lastModified": 1796287158,
-        "narHash": "sha256-LO7RoBIZoDRFsWbuZSQUewf2osxiTXvabQD3cnIy8SM=",
+        "lastModified": 1796397707,
+        "narHash": "sha256-zW1HJF4gnMniMGxRd2e03O8+7+3isIbgfriNe3BXU6g=",
         "owner": "spotdemo4",
         "repo": "trevstack",
-        "rev": "46c8a9f8a9a1b013fea50bbe4155cb3461d8bc35",
+        "rev": "9b88ce13ed2c022f7362325dffe189e83e6c68b7",
         "type": "github"
       },
       "original": {
         "owner": "spotdemo4",
         "repo": "trevstack",
-        "rev": "46c8a9f8a9a1b013fea50bbe4155cb3461d8bc35",
+        "rev": "9b88ce13ed2c022f7362325dffe189e83e6c68b7",
         "type": "github"
       }
     },
