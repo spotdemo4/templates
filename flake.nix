@@ -87,7 +87,7 @@
       };
     };
     trevstack = {
-      url = "github:spotdemo4/trevstack/848c4f0e2d7cf388a07fd6280ad0ee7977f640eb";
+      url = "github:spotdemo4/trevstack/ad9b5ad28c54a61d28d8b7d7664ca3dcb11a230a";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
