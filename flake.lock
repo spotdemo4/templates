@@ -13,17 +13,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797156839,
-        "narHash": "sha256-6Vtaw7RKc5CZ9TW+b0sxPN/T5K6lS/cWDFEeGmeoD/4=",
+        "lastModified": 1797327086,
+        "narHash": "sha256-WmifadPnT9G1gqpaPl/gsnlCZC+VvmPcJii2hSaG8qY=",
         "owner": "spotdemo4",
         "repo": "cpp-template",
-        "rev": "89d4fe6673a7391478ceb396ddec4315ee1eee8c",
+        "rev": "3c422d7b4336243827c7e1f4338f36fed7ec3f13",
         "type": "github"
       },
       "original": {
         "owner": "spotdemo4",
         "repo": "cpp-template",
-        "rev": "89d4fe6673a7391478ceb396ddec4315ee1eee8c",
+        "rev": "3c422d7b4336243827c7e1f4338f36fed7ec3f13",
         "type": "github"
       }
     },
@@ -82,17 +82,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797156499,
-        "narHash": "sha256-zPod982tOklUlnaMRlHQw2eN7iylYsBOX40715ruypg=",
+        "lastModified": 1797327719,
+        "narHash": "sha256-nPrRdearkAvxc4xHeZe0DxzltdeeDO5A7up35ZCkE3E=",
         "owner": "spotdemo4",
         "repo": "gleam-template",
-        "rev": "951c1124f9c18d84a54a6f0783c69056eee1c840",
+        "rev": "f32aa41177609144406362899bea4c8de158f98f",
         "type": "github"
       },
       "original": {
         "owner": "spotdemo4",
         "repo": "gleam-template",
-        "rev": "951c1124f9c18d84a54a6f0783c69056eee1c840",
+        "rev": "f32aa41177609144406362899bea4c8de158f98f",
         "type": "github"
       }
     },
@@ -110,17 +110,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797285722,
-        "narHash": "sha256-0Uw+LGWZ9/oklb0Qu5QfUlAyyILHRsyVDJP1Ktfzuic=",
+        "lastModified": 1797326775,
+        "narHash": "sha256-zK+3KF7CZHKXPJOa09f9ZMj3nN5qriPtnICMoNdpkC8=",
         "owner": "spotdemo4",
         "repo": "go-template",
-        "rev": "fe8450b86777059db82cc8ead98da26036d308e0",
+        "rev": "bcc64bb939c876c1e11904c2ff791fa72bf6df05",
         "type": "github"
       },
       "original": {
         "owner": "spotdemo4",
         "repo": "go-template",
-        "rev": "fe8450b86777059db82cc8ead98da26036d308e0",
+        "rev": "bcc64bb939c876c1e11904c2ff791fa72bf6df05",
         "type": "github"
       }
     },
@@ -181,17 +181,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797156694,
-        "narHash": "sha256-L1yBfOe8no01uE9b9Da26UloHg85RY9NSPZsdxpHO8c=",
+        "lastModified": 1797327521,
+        "narHash": "sha256-k+HtS9Pf/Iacw9Mq7ocy+UvnF3SB/zUgyQEv7ZnYpeg=",
         "owner": "spotdemo4",
         "repo": "kotlin-template",
-        "rev": "e1558fb3859496073581c0d9971588f0d8297b8e",
+        "rev": "56d3fb7ad8ae3f9552f4f6a21ec2dc81dfc1a781",
         "type": "github"
       },
       "original": {
         "owner": "spotdemo4",
         "repo": "kotlin-template",
-        "rev": "e1558fb3859496073581c0d9971588f0d8297b8e",
+        "rev": "56d3fb7ad8ae3f9552f4f6a21ec2dc81dfc1a781",
         "type": "github"
       }
     },
@@ -224,17 +224,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797156695,
-        "narHash": "sha256-8ov74cu05RzND2VvTTgts5Z/guyDruzhHKxMG8eWaEA=",
+        "lastModified": 1797327403,
+        "narHash": "sha256-U1MTK7er5pEpujsneUdSXRL3zlavtN8nVLs8/Y414h8=",
         "owner": "spotdemo4",
         "repo": "node-template",
-        "rev": "ab36792c2e735e65b104f239434e45dfcb72ad3a",
+        "rev": "17f9043eaf9489063661fa917a5b0bb80dde1fba",
         "type": "github"
       },
       "original": {
         "owner": "spotdemo4",
         "repo": "node-template",
-        "rev": "ab36792c2e735e65b104f239434e45dfcb72ad3a",
+        "rev": "17f9043eaf9489063661fa917a5b0bb80dde1fba",
         "type": "github"
       }
     },
@@ -251,17 +251,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797156754,
-        "narHash": "sha256-0cPYkwnuOsoVNEWp25k7Jz/nfAmmJPL94twqP7YZ0v8=",
+        "lastModified": 1797327029,
+        "narHash": "sha256-UuS2shNvTIspEZr7CBOAIpMJrIGky9oS2mSiuoqFOcI=",
         "owner": "spotdemo4",
         "repo": "python-template",
-        "rev": "ee9e804993040786205bd51333a6b5f8917a95bb",
+        "rev": "e2a5e532f7ebeebec64d0db13635a1c830e474e1",
         "type": "github"
       },
       "original": {
         "owner": "spotdemo4",
         "repo": "python-template",
-        "rev": "ee9e804993040786205bd51333a6b5f8917a95bb",
+        "rev": "e2a5e532f7ebeebec64d0db13635a1c830e474e1",
         "type": "github"
       }
     },
@@ -295,17 +295,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797156661,
-        "narHash": "sha256-+hRxqoEZkEbCaBHA3T6FkJGsPcrpCxJ6WiIsWi8r26A=",
+        "lastModified": 1797327626,
+        "narHash": "sha256-Nk8k69Z3gEOCzZWZCT8UqWAaE5pX2FltlOrAL2CcnNs=",
         "owner": "spotdemo4",
         "repo": "rust-template",
-        "rev": "061794e1666a623bf50179776ffb0589916a7253",
+        "rev": "11f5723e99a105d95ef18da3a0f610a182c80b47",
         "type": "github"
       },
       "original": {
         "owner": "spotdemo4",
         "repo": "rust-template",
-        "rev": "061794e1666a623bf50179776ffb0589916a7253",
+        "rev": "11f5723e99a105d95ef18da3a0f610a182c80b47",
         "type": "github"
       }
     },
@@ -352,17 +352,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797156708,
-        "narHash": "sha256-Y7fg6PZSsn5V0wlJzGt54By/bhBvYCzlru29OfZ1500=",
+        "lastModified": 1797327026,
+        "narHash": "sha256-7Ah5pYQKPbGH8MH3TJiQU/lYtdaI9kqeb6OXbmdbQYA=",
         "owner": "spotdemo4",
         "repo": "template",
-        "rev": "d6712b8f4052aa138f1a8cf163d4c98a3bea67a4",
+        "rev": "5ce3843195487a4029dd4d0dcc4222f684694086",
         "type": "github"
       },
       "original": {
         "owner": "spotdemo4",
         "repo": "template",
-        "rev": "d6712b8f4052aa138f1a8cf163d4c98a3bea67a4",
+        "rev": "5ce3843195487a4029dd4d0dcc4222f684694086",
         "type": "github"
       }
     },
@@ -439,17 +439,17 @@
         "trevrpc": "trevrpc"
       },
       "locked": {
-        "lastModified": 1797285686,
-        "narHash": "sha256-q0jlgIx+bsGMqTlkdPpqUmyVe+5brXRUMMcZGP2/CQ8=",
+        "lastModified": 1797372119,
+        "narHash": "sha256-DJMLwqdRXmriMSmd+IzX7+gyhO4QHNxFWyc7IrBOMT4=",
         "owner": "spotdemo4",
         "repo": "trevstack",
-        "rev": "82ced2ed1a14c6594c4e2e22721d572e74948156",
+        "rev": "bcffa7fa7aecc9975b4efe4761a0d41685d58c93",
         "type": "github"
       },
       "original": {
         "owner": "spotdemo4",
         "repo": "trevstack",
-        "rev": "82ced2ed1a14c6594c4e2e22721d572e74948156",
+        "rev": "bcffa7fa7aecc9975b4efe4761a0d41685d58c93",
         "type": "github"
       }
     },
@@ -466,17 +466,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1797156672,
-        "narHash": "sha256-I4OEJPMk8tC7R4z7Div4mCp/1x+bQr9jOG3UpTWFzrQ=",
+        "lastModified": 1797327558,
+        "narHash": "sha256-kWKsOLQzYO5oluAygkSfQ9uYmO6JsgwNLIVDECVYE1I=",
         "owner": "spotdemo4",
         "repo": "zig-template",
-        "rev": "0a9eb227944c61cdb05a70237c105b7ca809fbdb",
+        "rev": "8b7e77a32e3369ab6bbaa26c92f9dcd013e4f81b",
         "type": "github"
       },
       "original": {
         "owner": "spotdemo4",
         "repo": "zig-template",
-        "rev": "0a9eb227944c61cdb05a70237c105b7ca809fbdb",
+        "rev": "8b7e77a32e3369ab6bbaa26c92f9dcd013e4f81b",
         "type": "github"
       }
     }
