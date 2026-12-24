@@ -23,7 +23,7 @@
 
     # templates
     go-template = {
-      url = "github:spotdemo4/go-template/ac87d06b986a696d6e6af5771c8565b56750cf0b";
+      url = "github:spotdemo4/go-template/ecdf999323b1011cc753d32f2a87bd9ddb7e33c7";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
@@ -31,7 +31,7 @@
       };
     };
     node-template = {
-      url = "github:spotdemo4/node-template/b8cdbd3802543fb857ad09faaf1794eb5292cf61";
+      url = "github:spotdemo4/node-template/8e85e133b4132c0015dd0ea1b2fe5c5d57b7be77";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
@@ -39,7 +39,7 @@
       };
     };
     rust-template = {
-      url = "github:spotdemo4/rust-template/6be76f35b794f27d7bd679dd6f43bdfbade7c468";
+      url = "github:spotdemo4/rust-template/884e0c0b8ac17b34311fc1ac3b36c0d7dd37a084";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
@@ -47,7 +47,7 @@
       };
     };
     python-template = {
-      url = "github:spotdemo4/python-template/6e2fc258e6d81b34472e9cfd2d04508d24d2b2f3";
+      url = "github:spotdemo4/python-template/2aac4fbdc748c22cae5aff3d28e4206e46ea0d10";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
@@ -55,7 +55,7 @@
       };
     };
     gleam-template = {
-      url = "github:spotdemo4/gleam-template/56f34ecc3f27e56390187084dc0375d879379a6c";
+      url = "github:spotdemo4/gleam-template/a5abf6dd67052a3fa27dd000e975771943040463";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
@@ -63,7 +63,7 @@
       };
     };
     zig-template = {
-      url = "github:spotdemo4/zig-template/a48718133dd9b2147f57f6933d2527ae8d7849b7";
+      url = "github:spotdemo4/zig-template/2fb7793e9125866299811d7c95234732c1b9ecb3";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
@@ -71,7 +71,7 @@
       };
     };
     cpp-template = {
-      url = "github:spotdemo4/cpp-template/d844aadae74aa478af875429606c24585175fc6d";
+      url = "github:spotdemo4/cpp-template/4b549913c83393b8cf8bab4110a8a2f825a4e40c";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
@@ -79,7 +79,7 @@
       };
     };
     kotlin-template = {
-      url = "github:spotdemo4/kotlin-template/03acdf0f56b14612876987630057bff2e1fdd1c1";
+      url = "github:spotdemo4/kotlin-template/0587b383d93bb7118bb1dfb70eee717868b49c30";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
@@ -87,7 +87,7 @@
       };
     };
     trevstack = {
-      url = "github:spotdemo4/trevstack/e6ee46a8467445ec8a67a7cf467fdfcd8a7c22e4";
+      url = "github:spotdemo4/trevstack/41a1418fb8672d28eff99de5ddab06ad5bbec4a1";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
@@ -95,7 +95,7 @@
       };
     };
     template = {
-      url = "github:spotdemo4/template/83b05a990f12357284251a6e1b357d75fbdf8280";
+      url = "github:spotdemo4/template/df24e89a20e5f12d99c9f7745937dc384b3e763f";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
