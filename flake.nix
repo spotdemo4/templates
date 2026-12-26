@@ -23,7 +23,7 @@
 
     # templates
     go-template = {
-      url = "github:spotdemo4/go-template/f0275e52901ad40a5197c0daebae29955cfe5df2";
+      url = "github:spotdemo4/go-template/85960a3fbc78889b71cd2a83f1454a742ee15326";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
