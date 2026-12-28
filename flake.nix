@@ -23,7 +23,7 @@
 
     # templates
     go-template = {
-      url = "github:spotdemo4/go-template/54a89f077085286e8203bce762293de81389d8d3";
+      url = "github:spotdemo4/go-template/55af2b25bdedae25656740e623bf216ad43fddce";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
@@ -87,7 +87,7 @@
       };
     };
     trevstack = {
-      url = "github:spotdemo4/trevstack/41a1418fb8672d28eff99de5ddab06ad5bbec4a1";
+      url = "github:spotdemo4/trevstack/b23cf71abc4128bf7bbd31bcc458d7bddeab3a75";
       inputs = {
         systems.follows = "systems";
         nixpkgs.follows = "nixpkgs";
