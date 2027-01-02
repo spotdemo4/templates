@@ -439,17 +439,17 @@
         "trevrpc": "trevrpc"
       },
       "locked": {
-        "lastModified": 1798795514,
-        "narHash": "sha256-o+hh0lyMvBOnC6t2SVir+7IQ+mPW7rnhKZP0uLc9tTw=",
+        "lastModified": 1798882130,
+        "narHash": "sha256-xa7bM76T0+m2g6NV4DIKKPcKkUKYAbAiiwp1duLbAd4=",
         "owner": "spotdemo4",
         "repo": "trevstack",
-        "rev": "de9238baa0289048f1a781d261c857c71ff77228",
+        "rev": "061ac58e6c8849f231f25f9a06631d39cc81ad00",
         "type": "github"
       },
       "original": {
         "owner": "spotdemo4",
         "repo": "trevstack",
-        "rev": "de9238baa0289048f1a781d261c857c71ff77228",
+        "rev": "061ac58e6c8849f231f25f9a06631d39cc81ad00",
         "type": "github"
       }
     },
